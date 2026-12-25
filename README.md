@@ -67,3 +67,6 @@ OpenAI-authored code and documentation are licensed under the [Sign-in with Chat
 Bundled Inter and Open Sans fonts include their licence files. SF Pro uses the system font on Apple platforms and falls back on other platforms.
 
 For contribution policy, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-L2 -->
